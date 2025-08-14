@@ -1,0 +1,44 @@
+# =========================
+# PhpStorm & IDE settings
+# =========================
+.idea/
+*.iml
+
+# =========================
+# Symfony directories
+# =========================
+/var/
+/vendor/
+/node_modules/
+/public/bundles/
+/public/build/
+
+# =========================
+# Symfony cache & logs
+# =========================
+/var/cache/
+/var/logs/
+/var/sessions/
+/var/tmp/
+
+# =========================
+# Environment files
+# =========================
+.env.local
+.env.local.php
+.env.*.local
+.env.test
+.env.dev
+
+# =========================
+# Docker stuff
+# =========================
+/docker/php/php.ini
+/.docker/
+/docker-compose.override.yml
+
+# =========================
+# Misc
+# =========================
+.DS_Store
+Thumbs.db
