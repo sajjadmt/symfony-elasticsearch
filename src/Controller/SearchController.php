@@ -10,7 +10,7 @@ use Symfony\Component\Routing\Attribute\Route;
 
 final class SearchController extends AbstractController
 {
-    #[Route('/search', name: 'search_product')]
+    #[Route('/product/search', name: 'search_product')]
     public function search(
         Request $request,
         ElasticsearchService $esService
